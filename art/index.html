@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XHTN8M0BQX"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XHTN8M0BQX');</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="description" content="Original horse paintings by Rowdy Hop." />
+  <meta property="og:title" content="Rowdy Hop | Original Paintings" />
+  <meta property="og:description" content="Original horse paintings by Rowdy Hop." />
+  <meta property="og:image" content="https://rowdyhop.com/art/endurance.jpg" />
+  <meta property="og:url" content="https://rowdyhop.com/art/" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Rowdy Hop | Original Paintings" />
+  <meta name="twitter:description" content="Original horse paintings by Rowdy Hop." />
+  <meta name="twitter:image" content="https://rowdyhop.com/art/endurance.jpg" />
+  <title>Rowdy Hop | Original Paintings</title>
+  <link rel="icon" href="../american%20horse.png" type="image/png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Teko:wght@600;700&family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --gold: #C9901A;
+      --gold2: #E8B84B;
+      --gold3: #F5D06A;
+      --black: #080808;
+      --dark: #0e0e0e;
+      --card: #131313;
+      --border: #222222;
+      --text: #f0f0f0;
+      --muted: #666;
+      --dim: #999;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--black);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      font-size: 16px;
+      line-height: 1.5;
+      overflow-x: hidden;
+    }
+
+    a { color: inherit; }
+
+    .site-header {
+      display: flex;
+      justify-content: center;
+      padding: 1.6rem 1.25rem 1.2rem;
+      border-bottom: 1px solid var(--border);
+      background: rgba(8,8,8,0.96);
+    }
+
+    .site-header img {
+      height: 64px;
+      width: auto;
+      display: block;
+    }
+
+    .intro {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 2.6rem 1.25rem 1.4rem;
+      text-align: center;
+    }
+
+    .intro p {
+      font-size: 1.02rem;
+      color: var(--dim);
+      line-height: 1.7;
+    }
+
+    .intro a {
+      display: inline-block;
+      margin-top: 0.85rem;
+      color: var(--gold2);
+      text-decoration: none;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .intro a:hover { color: var(--gold3); }
+
+    .work {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 2.4rem 1.25rem 3.2rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .painting-frame {
+      background: #050505;
+      border: 1px solid var(--border);
+      box-shadow: 0 0 40px rgba(201,144,26,0.12), 0 18px 50px rgba(0,0,0,0.55);
+    }
+
+    .painting-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .work-title {
+      font-family: 'Teko', sans-serif;
+      font-size: clamp(2.3rem, 6vw, 3.4rem);
+      line-height: 0.95;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      margin: 1.45rem 0 0.45rem;
+    }
+
+    .work-meta {
+      color: var(--gold2);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      margin-bottom: 0.55rem;
+    }
+
+    .work-status {
+      display: inline-block;
+      font-size: 0.62rem;
+      font-weight: 800;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold2);
+      border: 1px solid var(--gold);
+      padding: 0.28rem 0.6rem;
+      margin-bottom: 1.15rem;
+    }
+
+    .work-desc {
+      color: var(--dim);
+      font-size: 0.95rem;
+      line-height: 1.8;
+      max-width: 40rem;
+    }
+
+    .work-desc p + p { margin-top: 0.95rem; }
+
+    .collector {
+      margin-top: 1.7rem;
+    }
+
+    .collector-label {
+      font-size: 0.62rem;
+      font-weight: 800;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.75rem;
+    }
+
+    .collector-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.85rem;
+      max-width: 420px;
+    }
+
+    .collector-pair a {
+      display: block;
+      border: 1px solid var(--border);
+      background: var(--card);
+    }
+
+    .collector-pair img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .inquire {
+      display: inline-block;
+      margin-top: 1.45rem;
+      padding: 0.8rem 2.1rem;
+      background: var(--gold2);
+      color: var(--black);
+      text-decoration: none;
+      font-size: 0.65rem;
+      font-weight: 800;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+    }
+
+    .inquire:hover { background: var(--gold3); }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 2.4rem 1.25rem 2.2rem;
+      text-align: center;
+    }
+
+    footer img {
+      width: min(180px, 70vw);
+      height: auto;
+      display: block;
+      margin: 0 auto 1rem;
+    }
+
+    .footer-copy {
+      font-size: 0.62rem;
+      color: var(--muted);
+      letter-spacing: 0.1em;
+    }
+
+    @media (max-width: 600px) {
+      .site-header { padding: 1.15rem 1rem 0.95rem; }
+      .site-header img { height: 50px; }
+      .intro { padding: 2rem 1.1rem 1.1rem; }
+      .work { padding: 1.8rem 1.1rem 2.6rem; }
+      .collector-pair { max-width: none; gap: 0.65rem; }
+      .inquire { width: 100%; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <a href="https://rowdyhop.com/">
+      <img src="logo.png" alt="Rowdy Hop" width="386" height="160" />
+    </a>
+  </header>
+
+  <div class="intro">
+    <p>Original horse paintings by Rowdy Hop.</p>
+    <a href="mailto:howdy@rowdyhop.com?subject=Commission%20inquiry">Inquire about a commission</a>
+  </div>
+
+  <article class="work" id="endurance">
+    <div class="painting-frame">
+      <img src="endurance.jpg" alt="Endurance, original acrylic painting by Rowdy Hop" width="1500" height="2000" />
+    </div>
+    <h1 class="work-title">Endurance (忍)</h1>
+    <p class="work-meta">30 x 40 in, original acrylic on canvas, 2026</p>
+    <p class="work-status">Sold</p>
+    <div class="work-desc">
+      <p>The character 忍 means endurance. It's written as a blade resting over a heart.</p>
+      <p>This horse has been beaten, bruised, and knocked down, but horses don't stop. We take the pain and the obstacles life throws at us, and with every hit we get stronger. We keep moving forward.</p>
+      <p>I painted this during a very dark time. I was in a deep depression, longing for love and forgiveness, and I slashed and splattered everything I felt onto the canvas. Somewhere in there I realized the beating I was taking was coming from myself. We beat ourselves up so hard over our mistakes, but we're only human.</p>
+      <p>We all fall. What matters is that we come back stronger than before.</p>
+      <p>Rowdy Hop ® / Original acrylic on canvas, 2026</p>
+    </div>
+    <div class="collector">
+      <p class="collector-label">Collector card</p>
+      <div class="collector-pair">
+        <a href="endurance-card-front.jpg"><img src="endurance-card-front.jpg" alt="Endurance collector card front" width="714" height="1000" /></a>
+        <a href="endurance-card-back.jpg"><img src="endurance-card-back.jpg" alt="Endurance collector card back" width="714" height="1000" /></a>
+      </div>
+    </div>
+    <a class="inquire" href="mailto:howdy@rowdyhop.com?subject=Endurance%20(%E5%BF%8D)">Inquire</a>
+  </article>
+
+  <article class="work" id="one-heart">
+    <div class="painting-frame">
+      <img src="one-heart.jpg" alt="One Heart, original acrylic painting by Rowdy Hop" width="1494" height="2000" loading="lazy" />
+    </div>
+    <h2 class="work-title">One Heart (同心)</h2>
+    <p class="work-meta">30 x 40 in, original acrylic on canvas, 2026</p>
+    <p class="work-status">Sold</p>
+    <div class="work-desc">
+      <p>The characters 同心 mean one heart.</p>
+      <p>This is the herd, horses running together as one, and no one gets left behind.</p>
+      <p>This painting is a symbol of forgiveness for the people we've hurt and the people who have hurt us. There's room in this herd for them. We can still love them and remember that we are all in this life together.</p>
+      <p>You are never alone.</p>
+      <p>Rowdy Hop ® / Original acrylic on canvas, 2026</p>
+    </div>
+    <div class="collector">
+      <p class="collector-label">Collector card</p>
+      <div class="collector-pair">
+        <a href="one-heart-card-front.jpg"><img src="one-heart-card-front.jpg" alt="One Heart collector card front" width="714" height="1000" loading="lazy" /></a>
+        <a href="one-heart-card-back.jpg"><img src="one-heart-card-back.jpg" alt="One Heart collector card back" width="714" height="1000" loading="lazy" /></a>
+      </div>
+    </div>
+    <a class="inquire" href="mailto:howdy@rowdyhop.com?subject=One%20Heart%20(%E5%90%8C%E5%BF%83)">Inquire</a>
+  </article>
+
+  <article class="work" id="untitled-storm">
+    <div class="painting-frame">
+      <img src="storm-horse-eye.jpg" alt="Untitled (Storm), original acrylic painting by Rowdy Hop" width="1117" height="1375" loading="lazy" />
+    </div>
+    <h2 class="work-title">Untitled (Storm)</h2>
+    <p class="work-meta">Original acrylic on canvas, 2026</p>
+    <div class="work-desc">
+      <p>A close-up of a horse's eye in a storm.</p>
+    </div>
+    <a class="inquire" href="mailto:howdy@rowdyhop.com?subject=Untitled%20(Storm)">Inquire</a>
+  </article>
+
+  <footer>
+    <img src="logo.png" alt="Rowdy Hop" width="386" height="160" />
+    <p class="footer-copy">© 2026 Rowdy Hop</p>
+  </footer>
+</body>
+</html>
